@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Oliver.
 
 I am interested in ML, research, and mathematics.
 
